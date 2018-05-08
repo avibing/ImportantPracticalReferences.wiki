@@ -6,3 +6,5 @@ https://stackoverflow.com/questions/921667/how-do-i-add-an-implementation-versio
 
 **manifest.mf file should not be changed + maven ear**
 http://maven.apache.org/plugins/maven-ear-plugin/ear-mojo.html
+
+https://antoniogoncalves.org/2009/10/23/because-i-always-forget-how-to-use-maven-ear-plugin/
